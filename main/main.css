@@ -1,0 +1,111 @@
+/* --- ОБНУЛЕНИЕ СТИЛЕЙ --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Важно: чтобы отступы не ломали ширину блоков */
+}
+
+body {
+    font-family: "Arial Rounded MT", Arial, sans-serif;
+    font-weight: 400;
+    color: #fff;
+    padding: 0;
+}
+
+a {
+    text-decoration: none; /* Убираем подчеркивание правильно */
+}
+
+/* --- СЕТКА --- */
+.wrapper {
+    background: #A840ED;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1400px; /* Чтобы сайт не вылезал за экраны */
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+/* --- ШАПКА --- */
+header {
+    padding: 30px 0;
+    display: flex; /* Делаем флекс-контейнер */
+    justify-content: space-between; /* Лого слева, навигация справа */
+    align-items: center; /* Выравнивание по центру высоты */
+}
+
+/* Исправляем селектор: в HTML у тебя <span class="logo"> внутри header */
+header .logo {
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: 700; /* Исправлено с 58 (такого веса почти не бывает) */
+    padding: 20px;
+}
+
+header nav {
+    width: 50%;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end; /* Сдвигаем всё меню вправо */
+    gap: 30px; /* Делаем одинаковые отступы между пунктами */
+}
+
+header nav ul li a {
+    color: #fff;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover {
+    opacity: 0.7;
+}
+
+/* --- ГЕРОЙ-СЕКЦИЯ --- */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.hero--info {
+    max-width: 600px;
+}
+
+.hero--info h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    margin-left: 250px;
+}
+
+.hero--info h3 {
+   margin-left: 200px;
+}
+
+.hero img {
+    max-width: 500px;
+    width: 100%;
+    margin-right: 150px;
+    margin-top: 50px;
+
+}
+
+.btn-signin {
+   background-color: #49B1F2;
+   padding: 5px 10px;
+   border-radius: 5px;
+}
+
+/* ШПАРГАЛКА ПО FLEXBOX (Твои заметки, исправлено):
+   
+   1. justify-content — управляет выравниванием по ГОРИЗОНТАЛИ 
+      (start, center, end, space-between).
+   2. align-items — управляет выравниванием по ВЕРТИКАЛИ 
+      (наверх, в центр, вниз).
+   3. flex-direction — меняет направление: row (в ряд) или column (в столбик).
+*/

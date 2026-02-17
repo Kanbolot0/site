@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Важно: чтобы отступы не ломали ширину блоков */
+}
+
+body {
+    font-family: "Arial Rounded MT", Arial, sans-serif;
+    font-weight: 400;
+    color: #fff;
+    padding: 0;
+}
+
+a {
+    text-decoration: none; /* Убираем подчеркивание правильно */
+}
+
+/* --- СЕТКА --- */
+.wrapper {
+    background: #A840ED;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1400px; /* Чтобы сайт не вылезал за экраны */
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+/* --- ШАПКА --- */
+header {
+    padding: 30px 0;
+    display: flex; /* Делаем флекс-контейнер */
+    justify-content: space-between; /* Лого слева, навигация справа */
+    align-items: center; /* Выравнивание по центру высоты */
+}
+
+/* Исправляем селектор: в HTML у тебя <span class="logo"> внутри header */
+header .logo {
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: 700; /* Исправлено с 58 (такого веса почти не бывает) */
+    padding: 20px;
+}
+
+header nav {
+    width: 50%;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end; /* Сдвигаем всё меню вправо */
+    gap: 30px; /* Делаем одинаковые отступы между пунктами */
+}
+
+header nav ul li a {
+    color: #fff;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover {
+    opacity: 0.7;
+}
+
+.btn-signin {
+   background-color: #49B1F2;
+   padding: 5px 10px;
+   border-radius: 5px;
+}
+
+.hero-about-conteiner img {
+    direction: flex;
+    justify-content: center;
+
+}
